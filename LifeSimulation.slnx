@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="ConsoleLife/ConsoleLife.csproj" Id="8f7c7c91-c35e-4156-b417-81dbbbe924e0" />
   <Project Path="LifeSimulation/LifeSimulation.csproj" Id="32eacc1a-6499-41e6-8e34-43cb6ae4a4c5" />
 </Solution>
